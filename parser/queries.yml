@@ -1,0 +1,34 @@
+solidity_queries:
+    pragma:
+        "
+        (
+        pragma_directive
+        ) @pragma
+        "
+    all_imports:
+        "
+        (
+        import_directive
+        ) @import
+        "
+    all_comments:
+        "
+        (
+        comment
+        ) @comment
+        "
+    all_contracts:
+        "
+        (contract_declaration) @contract
+        (library_declaration) @contract 
+        (interface_declaration) @interface
+        "
+    all_functions_and_body:
+        "
+        (function_definition) @func 
+        (fallback_receive_definition) @fallback
+        "
+    function_calls:
+        "
+        (call_expression) @func_call
+        "

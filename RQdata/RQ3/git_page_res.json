@@ -1,0 +1,1591 @@
+{
+    "0xV19@@TokenProvidence": {
+        "repo": "0xV19@@TokenProvidence",
+        "result": [
+            {
+                "name": "pancakeswap@@pancake-swap-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "pancakeswap@@pancake-swap-core",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "0xlaozi@@qidao": {
+        "repo": "0xlaozi@@qidao",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.2.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "0xmic@@solidity": {
+        "repo": "0xmic@@solidity",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.5",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.0.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "0xpancaker@@ethereum-solidity-development": {
+        "repo": "0xpancaker@@ethereum-solidity-development",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.3",
+                "is_tag": true
+            }
+        ]
+    },
+    "AllCoinLab@@TheWeb3Project": {
+        "repo": "AllCoinLab@@TheWeb3Project",
+        "result": [
+            {
+                "name": "allcoinlab@@theweb3project",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "AppsusUK@@NFT-Collection-Deploy-Guide": {
+        "repo": "AppsusUK@@NFT-Collection-Deploy-Guide",
+        "result": [
+            {
+                "name": "appsusuk@@nft-collection-deploy-guide",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "ArchiDAO@@ArchiDAONFT": {
+        "repo": "ArchiDAO@@ArchiDAONFT",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "otterspace-xyz@@otterspace-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "rugpullindex@@erc4973",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts-upgradeable",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "ArturVargas@@avalanche-DAO": {
+        "repo": "ArturVargas@@avalanche-DAO",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "Asamartino@@EthernautChallenges": {
+        "repo": "Asamartino@@EthernautChallenges",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "BenTokenFinance@@benswapbch-contracts": {
+        "repo": "BenTokenFinance@@benswapbch-contracts",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.4",
+                "is_tag": true
+            }
+        ]
+    },
+    "Bhaney44@@ChainLinkHackathonSpring2022": {
+        "repo": "Bhaney44@@ChainLinkHackathonSpring2022",
+        "result": [
+            {
+                "name": "bhaney44@@chainlinkhackathonspring2022",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "BrightID@@BrightID-SmartContract": {
+        "repo": "BrightID@@BrightID-SmartContract",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.0.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "CarbonCreditProject@@Carbon-Project": {
+        "repo": "CarbonCreditProject@@Carbon-Project",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "ChengGong0602@@flashloan-arbitrage-bot": {
+        "repo": "ChengGong0602@@flashloan-arbitrage-bot",
+        "result": [
+            {
+                "name": "aave@@flashloan-box",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "sushiswap@@sushiswap",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "CutupAngel@@nft-marketplace": {
+        "repo": "CutupAngel@@nft-marketplace",
+        "result": [
+            {
+                "name": "centerprime@@cpxtoken",
+                "type": "UKN:git",
+                "version": "v0.6",
+                "is_tag": true
+            }
+        ]
+    },
+    "D3LAB-DAO@@d3lab-tube": {
+        "repo": "D3LAB-DAO@@d3lab-tube",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "DRIVENpol@@Subscription-Smart-Contract": {
+        "repo": "DRIVENpol@@Subscription-Smart-Contract",
+        "result": [
+            {
+                "name": "drivenpol@@subscription-smart-contract",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "Dexaran@@ERC223-token-standard": {
+        "repo": "Dexaran@@ERC223-token-standard",
+        "result": [
+            {
+                "name": "dexaran@@erc223-token-standard",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "Dhruv-2003@@30SmartContract_1": {
+        "repo": "Dhruv-2003@@30SmartContract_1",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.5",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.0.0",
+                "is_tag": true
+            },
+            {
+                "name": "uniswap@@v3-core",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "uniswap@@v3-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "ETH-PROFITO@@Hack-Pancakeswap-BSC-liquidity-with-most-expensive-Sol-contract-Leaked-2022": {
+        "repo": "ETH-PROFITO@@Hack-Pancakeswap-BSC-liquidity-with-most-expensive-Sol-contract-Leaked-2022",
+        "result": [
+            {
+                "name": "uniswap@@uniswap-v2-core",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "uniswap@@uniswap-v2-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "Ekolance@@Solidity-Bootcamp-2": {
+        "repo": "Ekolance@@Solidity-Bootcamp-2",
+        "result": [
+            {
+                "name": "owner@@repo",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.5",
+                "is_tag": true
+            }
+        ]
+    },
+    "ErichDylus@@100-Days-Of-Coding-Solidity": {
+        "repo": "ErichDylus@@100-Days-Of-Coding-Solidity",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "kleros@@erc-792",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "molochventures@@moloch",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "lexdao@@lexcorpus",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "ErichDylus@@Open-Source-Law": {
+        "repo": "ErichDylus@@Open-Source-Law",
+        "result": [
+            {
+                "name": "api3dao@@airnode",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "kalidao@@kali-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "erichdylus@@open-source-law",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "paulrberg@@prb-test",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "HashLips@@hashlips_nft_contract": {
+        "repo": "HashLips@@hashlips_nft_contract",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "HashLips@@solidity_smart_contracts": {
+        "repo": "HashLips@@solidity_smart_contracts",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "J4X-98@@Writeups": {
+        "repo": "J4X-98@@Writeups",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.4",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.0.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "KKCheah@@NFT-Staking-Prototype": {
+        "repo": "KKCheah@@NFT-Staking-Prototype",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.4",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.4.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "Karlblock@@Formation-Blockchain": {
+        "repo": "Karlblock@@Formation-Blockchain",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "Michael-Vander-Meiden@@Chainlink-Roulette": {
+        "repo": "Michael-Vander-Meiden@@Chainlink-Roulette",
+        "result": [
+            {
+                "name": "smartcontractkit@@chainlink",
+                "type": "UKN:git",
+                "version": "v0.6",
+                "is_tag": true
+            }
+        ]
+    },
+    "Miner-Labs@@ERC-X": {
+        "repo": "Miner-Labs@@ERC-X",
+        "result": [
+            {
+                "name": "vectorized@@solady",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "Nateliason@@smart-contract-examples": {
+        "repo": "Nateliason@@smart-contract-examples",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "OctoFi@@tentacle": {
+        "repo": "OctoFi@@tentacle",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "OpenSpace100@@blockchain-tasks": {
+        "repo": "OpenSpace100@@blockchain-tasks",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "PacktPublishing@@Mastering-Blockchain-Programming-with-Solidity": {
+        "repo": "PacktPublishing@@Mastering-Blockchain-Programming-with-Solidity",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-solidity",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "PavanAnanthSharma@@Aave-FlashLoan-using-solidity": {
+        "repo": "PavanAnanthSharma@@Aave-FlashLoan-using-solidity",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "PumpkingWok@@CTFGym": {
+        "repo": "PumpkingWok@@CTFGym",
+        "result": [
+            {
+                "name": "pumpkingwok@@ctfgym",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "SharedStake@@Contracts": {
+        "repo": "SharedStake@@Contracts",
+        "result": [
+            {
+                "name": "sharedstake-dev@@badger-system",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.4",
+                "is_tag": true
+            }
+        ]
+    },
+    "ShitPlanet@@ShitPlanetContract": {
+        "repo": "ShitPlanet@@ShitPlanetContract",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.3.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "SolidDevMain@@Solidity-Bot-for-Arbitrage-on-Uniswap": {
+        "repo": "SolidDevMain@@Solidity-Bot-for-Arbitrage-on-Uniswap",
+        "result": [
+            {
+                "name": "uniswap@@uniswap-v2-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "Tadpole-finance@@tadpole-protocol": {
+        "repo": "Tadpole-finance@@tadpole-protocol",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v2.5.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "Turing-Space@@Smart-Contract-Modular-Template": {
+        "repo": "Turing-Space@@Smart-Contract-Modular-Template",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-solidity",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "WaultFinance@@WAULT": {
+        "repo": "WaultFinance@@WAULT",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.4",
+                "is_tag": true
+            }
+        ]
+    },
+    "abhi3700@@evm-playground": {
+        "repo": "abhi3700@@evm-playground",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "arlav@@SUM205-2023": {
+        "repo": "arlav@@SUM205-2023",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.1.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "augury-finance@@core": {
+        "repo": "augury-finance@@core",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.1.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "authio-ethereum@@Audits": {
+        "repo": "authio-ethereum@@Audits",
+        "result": [
+            {
+                "name": "oraclize@@ethereum-api",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "beefyfinance@@beefy-protocol": {
+        "repo": "beefyfinance@@beefy-protocol",
+        "result": [
+            {
+                "name": "uniswap@@uniswap-v2-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.3.0",
+                "is_tag": true
+            },
+            {
+                "name": "uniswap@@uniswap-v3-core",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "bosmkamdi@@BSCFLASHBOT": {
+        "repo": "bosmkamdi@@BSCFLASHBOT",
+        "result": [
+            {
+                "name": "uniswap@@uniswap-v2-core",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "uniswap@@uniswap-v2-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "cclabsInc@@BlockChainExploitation": {
+        "repo": "cclabsInc@@BlockChainExploitation",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "centerprime@@NETFLIX-NFT": {
+        "repo": "centerprime@@NETFLIX-NFT",
+        "result": [
+            {
+                "name": "centerprime@@cpxtoken",
+                "type": "UKN:git",
+                "version": "v0.6",
+                "is_tag": true
+            }
+        ]
+    },
+    "chronogical@@Pancakeswap-FlashLoan-Simulation": {
+        "repo": "chronogical@@Pancakeswap-FlashLoan-Simulation",
+        "result": [
+            {
+                "name": "chronogical@@pancakeswap-flashloan-simulation",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "cifunibas@@decentralized-insurance": {
+        "repo": "cifunibas@@decentralized-insurance",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.8.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "codeforests@@Solidity-100-Examples": {
+        "repo": "codeforests@@Solidity-100-Examples",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "coindefi@@COIN": {
+        "repo": "coindefi@@COIN",
+        "result": [
+            {
+                "name": "oraclize@@ethereum-api",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "cryptopunksnotdead@@punks.contracts": {
+        "repo": "cryptopunksnotdead@@punks.contracts",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.4.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "cryptosguru@@Solidity_Patterns": {
+        "repo": "cryptosguru@@Solidity_Patterns",
+        "result": [
+            {
+                "name": "oraclize@@ethereum-api",
+                "type": "UKN:git",
+                "version": "0.4",
+                "is_tag": true
+            }
+        ]
+    },
+    "davidpius95@@NFT-Staking-contract": {
+        "repo": "davidpius95@@NFT-Staking-contract",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "defispartan@@testnet-flash-liquidity": {
+        "repo": "defispartan@@testnet-flash-liquidity",
+        "result": [
+            {
+                "name": "aave@@aave-v3-core",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "aave@@aave-v3-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "aave@@protocol-v2",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "deusfinance@@automatic-market-maker": {
+        "repo": "deusfinance@@automatic-market-maker",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "domhaobaobao@@gallery": {
+        "repo": "domhaobaobao@@gallery",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "enderphan94@@solidity-pentest": {
+        "repo": "enderphan94@@solidity-pentest",
+        "result": [
+            {
+                "name": "consensysmesh@@openzeppelin-solidity",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "everx-labs@@DeBot-IS-consortium": {
+        "repo": "everx-labs@@DeBot-IS-consortium",
+        "result": [
+            {
+                "name": "tonlabs@@debots",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "tonlabs@@debot-is-consortium",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "everx-labs@@debots": {
+        "repo": "everx-labs@@debots",
+        "result": [
+            {
+                "name": "tonlabs@@debot-is-consortium",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "fifikobayashi@@DeFi-Stuff": {
+        "repo": "fifikobayashi@@DeFi-Stuff",
+        "result": [
+            {
+                "name": "uniswap@@uniswap-v2-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "fifikobayashi@@Flash-Arb-Trader": {
+        "repo": "fifikobayashi@@Flash-Arb-Trader",
+        "result": [
+            {
+                "name": "aave@@flashloan-box",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "sushiswap@@sushiswap",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "fifikobayashi@@FlashMintArbitrage": {
+        "repo": "fifikobayashi@@FlashMintArbitrage",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v2.3.0",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v2.5.0",
+                "is_tag": true
+            },
+            {
+                "name": "mrdavey@@ez-flashloan",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "fifikobayashi@@For-the-WETH10-folks": {
+        "repo": "fifikobayashi@@For-the-WETH10-folks",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v2.5.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "figs999@@Ethereum": {
+        "repo": "figs999@@Ethereum",
+        "result": [
+            {
+                "name": "openzeppelin@@zeppelin-solidity",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "fourswordsio@@poba-kovan": {
+        "repo": "fourswordsio@@poba-kovan",
+        "result": [
+            {
+                "name": "smartcontractkit@@chainlink",
+                "type": "UKN:git",
+                "version": "v0.4",
+                "is_tag": true
+            }
+        ]
+    },
+    "fravoll@@solidity-patterns": {
+        "repo": "fravoll@@solidity-patterns",
+        "result": [
+            {
+                "name": "oraclize@@ethereum-api",
+                "type": "UKN:git",
+                "version": "0.4",
+                "is_tag": true
+            }
+        ]
+    },
+    "garysdevil@@BlockchainNote": {
+        "repo": "garysdevil@@BlockchainNote",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "geass-zero@@nyan.finance": {
+        "repo": "geass-zero@@nyan.finance",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "gitakileus@@BuilderDao-FlashLoan": {
+        "repo": "gitakileus@@BuilderDao-FlashLoan",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "gmondok@@ChainlinkCallOptions": {
+        "repo": "gmondok@@ChainlinkCallOptions",
+        "result": [
+            {
+                "name": "smartcontractkit@@chainlink",
+                "type": "UKN:git",
+                "version": "v0.6",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "gyarmatisomaw@@evmbot": {
+        "repo": "gyarmatisomaw@@evmbot",
+        "result": [
+            {
+                "name": "pancakeswap@@pancake-swap-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "hashlips@@solidity_basics": {
+        "repo": "hashlips@@solidity_basics",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "itsDMind@@Solidity-Zero2Hero": {
+        "repo": "itsDMind@@Solidity-Zero2Hero",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.5",
+                "is_tag": true
+            }
+        ]
+    },
+    "jakarmy@@solidity-summary": {
+        "repo": "jakarmy@@solidity-summary",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "jamesbachini@@LayerZero-Example": {
+        "repo": "jamesbachini@@LayerZero-Example",
+        "result": [
+            {
+                "name": "layerzero-labs@@solidity-examples",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "jamesbachini@@Solidity-Snippets": {
+        "repo": "jamesbachini@@Solidity-Snippets",
+        "result": [
+            {
+                "name": "layerzero-labs@@solidity-examples",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "johhonn@@realyield.farm-contracts": {
+        "repo": "johhonn@@realyield.farm-contracts",
+        "result": [
+            {
+                "name": "smartcontractkit@@chainlink",
+                "type": "UKN:git",
+                "version": "v0.6",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.1.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "kogecoin@@vault-contracts": {
+        "repo": "kogecoin@@vault-contracts",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.4",
+                "is_tag": true
+            }
+        ]
+    },
+    "lihongjun2@@Base-testnet": {
+        "repo": "lihongjun2@@Base-testnet",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "manuelinfosec@@flash-arb-bot": {
+        "repo": "manuelinfosec@@flash-arb-bot",
+        "result": [
+            {
+                "name": "aave@@flashloan-box",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "sushiswap@@sushiswap",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "michael-spengler@@blockchain-technologie-und-anwendungsgebiete-vorlesungsreihe": {
+        "repo": "michael-spengler@@blockchain-technologie-und-anwendungsgebiete-vorlesungsreihe",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.4",
+                "is_tag": true
+            },
+            {
+                "name": "smart-contract-modules-solidity@@solidity-logger",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "moonman369@@Simple-Voting-Contract": {
+        "repo": "moonman369@@Simple-Voting-Contract",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "moonman369@@WallT-1.0": {
+        "repo": "moonman369@@WallT-1.0",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "moonman369@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "mztacat@@Base": {
+        "repo": "mztacat@@Base",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "net2devcrypto@@Simple-ERC20-AirdropServer": {
+        "repo": "net2devcrypto@@Simple-ERC20-AirdropServer",
+        "result": [
+            {
+                "name": "net2devcrypto@@simple-erc20-airdropserver",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "net2devcrypto@@nftstaking": {
+        "repo": "net2devcrypto@@nftstaking",
+        "result": [
+            {
+                "name": "net2devcrypto@@n2dstaking",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "nightfury1111111111@@nft-rental-service": {
+        "repo": "nightfury1111111111@@nft-rental-service",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "nomadbitcoin@@solidity-youtube": {
+        "repo": "nomadbitcoin@@solidity-youtube",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "not-that-metaDAO@@MTOTM": {
+        "repo": "not-that-metaDAO@@MTOTM",
+        "result": [
+            {
+                "name": "jbx-protocol@@juice-contracts-v2",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "0.7",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.0.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "onurclgn@@SimpleBlockchainWallet": {
+        "repo": "onurclgn@@SimpleBlockchainWallet",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "openblockchains@@awesome-solidity": {
+        "repo": "openblockchains@@awesome-solidity",
+        "result": [
+            {
+                "name": "ethereum@@dapp-bin",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "orbit-chain@@bridge-contract": {
+        "repo": "orbit-chain@@bridge-contract",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.4",
+                "is_tag": true
+            }
+        ]
+    },
+    "plotchy@@defi-detective": {
+        "repo": "plotchy@@defi-detective",
+        "result": [
+            {
+                "name": "chiru-labs@@erc721a",
+                "type": "UKN:git",
+                "version": "v4.0.0",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.6.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "polycatfi@@polycat-contracts": {
+        "repo": "polycatfi@@polycat-contracts",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.1.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "polyroll@@polyroll-game": {
+        "repo": "polyroll@@polyroll-game",
+        "result": [
+            {
+                "name": "smartcontractkit@@chainlink",
+                "type": "UKN:git",
+                "version": "v0.6",
+                "is_tag": true
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.1.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "provable-things@@ethereum-examples": {
+        "repo": "provable-things@@ethereum-examples",
+        "result": [
+            {
+                "name": "provable-things@@ethereum-api",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "oraclize@@ethereum-api",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "oraclize@@ethereum-api",
+                "type": "UKN:git",
+                "version": "0.5",
+                "is_tag": true
+            },
+            {
+                "name": "oraclize@@ethereum-api",
+                "type": "UKN:git",
+                "version": "0.4",
+                "is_tag": true
+            }
+        ]
+    },
+    "sahilaujla@@solidity-sessions": {
+        "repo": "sahilaujla@@solidity-sessions",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "shayanloo@@Airdrop-Marketing": {
+        "repo": "shayanloo@@Airdrop-Marketing",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "solidblu1992@@ethereum": {
+        "repo": "solidblu1992@@ethereum",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-solidity",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "solidity-korea@@solidity-A-to-Z": {
+        "repo": "solidity-korea@@solidity-A-to-Z",
+        "result": [
+            {
+                "name": "openzeppelin@@zeppelin-solidity",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "oraclize@@ethereum-api",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "solidityDEXdev@@mev-bot-DEX-solidity": {
+        "repo": "solidityDEXdev@@mev-bot-DEX-solidity",
+        "result": [
+            {
+                "name": "uniswap@@uniswap-v2-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "sunnyRK@@chainlinkExternal": {
+        "repo": "sunnyRK@@chainlinkExternal",
+        "result": [
+            {
+                "name": "smartcontractkit@@chainlink",
+                "type": "UKN:git",
+                "version": "v0.6",
+                "is_tag": true
+            }
+        ]
+    },
+    "swarmfund@@swarm-compliant-contract": {
+        "repo": "swarmfund@@swarm-compliant-contract",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v2.5.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "tonlabs@@debot-is-consortium": {
+        "repo": "tonlabs@@debot-is-consortium",
+        "result": [
+            {
+                "name": "tonlabs@@debots",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "tonlabs@@debot-is-consortium",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "tonlabs@@debots": {
+        "repo": "tonlabs@@debots",
+        "result": [
+            {
+                "name": "tonlabs@@debot-is-consortium",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "veqtor@@ERC2309": {
+        "repo": "veqtor@@ERC2309",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v3.4.0",
+                "is_tag": true
+            }
+        ]
+    },
+    "whenubelieve@@gallery-contract-solidity": {
+        "repo": "whenubelieve@@gallery-contract-solidity",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "xCaptainFortune@@Token-Filter": {
+        "repo": "xCaptainFortune@@Token-Filter",
+        "result": [
+            {
+                "name": "pancakeswap@@pancake-swap-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "pancakeswap@@pancake-swap-core",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "z0r0z@@MultiVault": {
+        "repo": "z0r0z@@MultiVault",
+        "result": [
+            {
+                "name": "rari-capital@@solmate",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "zerohope1@@FrontRunBOT": {
+        "repo": "zerohope1@@FrontRunBOT",
+        "result": [
+            {
+                "name": "uniswap@@uniswap-v2-core",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "pancakefrontrun@@frontrunbot",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            },
+            {
+                "name": "uniswap@@uniswap-v2-periphery",
+                "type": "UKN:git",
+                "version": "latest",
+                "is_tag": false
+            }
+        ]
+    },
+    "zigtur@@Rareskills-Solidity-Bootcamp": {
+        "repo": "zigtur@@Rareskills-Solidity-Bootcamp",
+        "result": [
+            {
+                "name": "openzeppelin@@openzeppelin-contracts",
+                "type": "UKN:git",
+                "version": "v4.8.1",
+                "is_tag": true
+            }
+        ]
+    }
+}

@@ -1,0 +1,1384 @@
+{
+  "0xoscario@@staking-and-nft-mint": {
+    "name": "0xoscario@@staking-and-nft-mint",
+    "type": "clone,flattened contract",
+    "tpls": [
+      {
+        "name": "OpenZeppelin@@openzeppelin-contracts",
+        "type": "clone",
+        "version": "pragma solidity ^0.6.0",
+        "contracts": [
+          "EnumerableMap",
+          "Math",
+          "Counters",
+          "Address",
+          "IERC721Metadata",
+          "IERC165",
+          "SafeMath",
+          "IERC721",
+          "ERC721",
+          "Context",
+          "IERC20",
+          "IERC721Enumerable",
+          "Ownable",
+          "ERC165",
+          "ERC20",
+          "IERC721Receiver",
+          "SafeERC20",
+          "EnumerableSet",
+          "Strings"
+        ]
+      }
+    ],
+    "tpls_lens": 1,
+    "contracts_lens": 19
+  },
+  "lens-protocol@@core": {
+    "name": "lens-protocol@@core",
+    "type": "hardhat,foundry",
+    "tpls": [
+      {
+        "name": "aave@@protocol-v2",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "VersionedInitializable"
+        ]
+      },
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "git",
+        "version": null,
+        "contracts": [
+          "Ownable",
+          "Base64",
+          "ERC721Burnable",
+          "IERC1271",
+          "IERC20Metadata",
+          "IERC2981",
+          "IERC721Metadata",
+          "TransparentUpgradeableProxy",
+          "ERC721",
+          "SafeERC20",
+          "Proxy",
+          "Clones",
+          "IERC721",
+          "IERC20",
+          "IERC721Enumerable",
+          "Address",
+          "IERC165",
+          "ERC20",
+          "ERC165",
+          "ERC1271WalletMock",
+          "Strings",
+          "IERC721Receiver"
+        ]
+      },
+      {
+        "name": "lens-protocol@@seadrop",
+        "type": "git",
+        "version": null,
+        "contracts": [
+          "ERC721SeaDropCloneable",
+          "ISeaDrop",
+          "PublicDrop",
+          "ERC721SeaDropStructsErrorsAndEvents",
+          "Clones"
+        ]
+      },
+      {
+        "name": "foundry-rs@@forge-std",
+        "type": "git",
+        "version": null,
+        "contracts": [
+          "console",
+          "Script",
+          "Test"
+        ]
+      },
+      {
+        "name": "Vectorized@@solady",
+        "type": "git",
+        "version": null,
+        "contracts": [
+          "LibString",
+          "Base64"
+        ]
+      },
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "npm",
+        "version": "4.8.0",
+        "contracts": []
+      },
+      {
+        "name": "@openzeppelin/contracts-upgradeable",
+        "type": "npm",
+        "version": "^4.8.0",
+        "contracts": []
+      },
+      {
+        "name": "hardhat",
+        "type": "^2.12.0",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "ethereum-waffle",
+        "type": "npm",
+        "version": "3.4.0",
+        "contracts": []
+      },
+      {
+        "name": "manifoldxyz@@creator-core-solidity",
+        "type": "clone",
+        "version": "v3.0",
+        "contracts": [
+          "ERC721Core"
+        ]
+      }
+    ],
+    "tpls_lens": 10,
+    "contracts_lens": 34
+  },
+  "refcell@@twam": {
+    "name": "refcell@@twam",
+    "type": "none",
+    "tpls": [
+      {
+        "name": "dapphub@@ds-test",
+        "type": "gitsub",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "rari-capital@@solmate",
+        "type": "gitsub",
+        "version": null,
+        "contracts": [
+          "MockERC721",
+          "ERC20",
+          "DSTestPlus",
+          "MockERC20",
+          "FixedPointMathLib",
+          "ERC721TokenReceiver",
+          "SafeCastLib"
+        ]
+      },
+      {
+        "name": "brockelmore@@forge-std",
+        "type": "gitsub",
+        "version": null,
+        "contracts": [
+          "Vm",
+          "stdError",
+          "stdCheats"
+        ]
+      },
+      {
+        "name": "ZeframLou@@clones-with-immutable-args",
+        "type": "gitsub",
+        "version": null,
+        "contracts": [
+          "Clone",
+          "ClonesWithImmutableArgs"
+        ]
+      },
+      {
+        "name": "OpenZeppelin@@openzeppelin-contracts",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "IERC165",
+          "IERC721",
+          "IERC20"
+        ]
+      }
+    ],
+    "tpls_lens": 5,
+    "contracts_lens": 15
+  },
+  "metfi@@metfi-contracts": {
+    "name": "metfi@@metfi-contracts",
+    "type": null,
+    "tpls": [
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "UKN:npm",
+        "version": null,
+        "contracts": [
+          "IERC20",
+          "IERC721",
+          "ECDSA",
+          "Counters",
+          "IERC20Metadata",
+          "ERC721URIStorage",
+          "ERC721Metadata",
+          "Ownable",
+          "ERC20",
+          "ERC20Permit",
+          "ERC721Enumerable",
+          "ERC721",
+          "SafeERC20",
+          "IERC721Receiver",
+          "ERC20Burnable",
+          "EIP712",
+          "Address"
+        ]
+      },
+      {
+        "name": "uniswap@@v2-core",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "IERC20",
+          "SafeMath",
+          "UQ112x112",
+          "Math"
+        ]
+      },
+      {
+        "name": "Pancakeswap",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "IPancakeRouter01",
+          "IPancakeFactory",
+          "IPancakePair",
+          "PancakeLibrary",
+          "PancakeRouter",
+          "PancakeFactory"
+        ]
+      },
+      {
+        "name": "smartcontractkit@@chainlink",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "KeeperCompatibleInterface"
+        ]
+      },
+      {
+        "name": "Uniswap@@solidity-lib",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "TransferHelper"
+        ]
+      },
+      {
+        "name": "uniswap@@v2-periphery",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "IWETH"
+        ]
+      }
+    ],
+    "tpls_lens": 6,
+    "contracts_lens": 30
+  },
+  "LlamaPay@@llamapay": {
+    "name": "LlamaPay@@llamapay",
+    "type": "brownie,hardhat",
+    "tpls": [
+      {
+        "name": "OpenZeppelin/openzeppelin-contracts",
+        "type": "both",
+        "version": "4.5.0",
+        "contracts": []
+      },
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "^4.5.0",
+        "version": null,
+        "contracts": [
+          "IERC20",
+          "Ownable",
+          "SafeERC20",
+          "ERC20"
+        ]
+      },
+      {
+        "name": "ethereum-waffle",
+        "type": "^3.4.0",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "hardhat",
+        "type": "npm",
+        "version": null,
+        "contracts": [
+          "console"
+        ]
+      },
+      {
+        "name": "hardhat-deploy",
+        "type": "^0.11.0",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "boringcrypto@@BoringSolidity",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "BoringBatchable"
+        ]
+      }
+    ],
+    "tpls_lens": 6,
+    "contracts_lens": 6
+  },
+  "andreitoma8@@ERC721-Staking": {
+    "name": "andreitoma8@@ERC721-Staking",
+    "type": "brownie",
+    "tpls": [
+      {
+        "name": "OpenZeppelin/openzeppelin-contracts",
+        "type": "4.5.0",
+        "version": null,
+        "contracts": [
+          "IERC20",
+          "IERC721",
+          "ReentrancyGuard",
+          "Counters",
+          "Pausable",
+          "Ownable",
+          "ERC20",
+          "ERC721Enumerable",
+          "ERC721",
+          "SafeERC20",
+          "ERC721Metadata"
+        ]
+      }
+    ],
+    "tpls_lens": 1,
+    "contracts_lens": 11
+  },
+  "PatrickAlphaC@@defi-stake-yield-brownie": {
+    "name": "PatrickAlphaC@@defi-stake-yield-brownie",
+    "type": null,
+    "tpls": [
+      {
+        "name": "smartcontractkit/chainlink-brownie-contracts",
+        "type": "0.2.2",
+        "version": null,
+        "contracts": [
+        ]
+      },
+      {
+        "name": "OpenZeppelin/openzeppelin-contracts",
+        "type": "4.3.2",
+        "version": null,
+        "contracts": [
+        ]
+      },
+      {
+        "name": "@chainlink/contracts",
+        "type": "^0.0.9",
+        "version": null,
+        "contracts": [
+          "SafeMathChainlink",
+          "LinkTokenInterface",
+          "AggregatorV2V3Interface",
+          "AggregatorV3Interface",
+          "StandardToken",
+          "ChainlinkClient",
+          "ChainlinkRequestInterface",
+          "VRFConsumerBase",
+          "ERC677Token",
+          "LinkTokenReceiver"
+        ]
+      },
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "^3.2.0",
+        "version": null,
+        "contracts": [
+          "IERC20",
+          "Ownable",
+          "ERC20"
+        ]
+      },
+      {
+        "name": "truffle",
+        "type": "5.1.39",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "smartcontractkit@@chainlink",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "MockOracle",
+          "VRFCoordinatorMock",
+          "LinkToken"
+        ]
+      }
+    ],
+    "tpls_lens": 6,
+    "contracts_lens": 16
+  },
+  "trenddapp@@lottery": {
+    "name": "trenddapp@@lottery",
+    "type": "brownie",
+    "tpls": [
+      {
+        "name": "smartcontractkit/chainlink-brownie-contracts",
+        "type": "brownie",
+        "version": "0.4.2",
+        "contracts": [
+          "VRFCoordinatorV2Mock",
+          "VRFConsumerBaseV2",
+          "VRFCoordinatorV2Interface"
+        ]
+      },
+      {
+        "name": "OpenZeppelin/openzeppelin-contracts-upgradeable",
+        "type": "brownie",
+        "version": "4.5.0",
+        "contracts": [
+          "OwnableUpgradeable",
+          "Initializable"
+        ]
+      },
+      {
+        "name": "OpenZeppelin/openzeppelin-contracts",
+        "type": "brownie",
+        "version": "4.5.0",
+        "contracts": [
+          "ITransparentUpgradeableProxy",
+          "ProxyAdmin",
+          "TransparentUpgradeableProxy",
+          "Ownable"
+        ]
+      }
+    ],
+    "tpls_lens": 3,
+    "contracts_lens": 9
+  },
+  "ethzoomer@@optimism-prices": {
+    "name": "ethzoomer@@optimism-prices",
+    "type": "foundry,brownie",
+    "tpls": [
+      {
+        "name": "foundry-rs@@forge-std",
+        "type": "gitsubmod",
+        "version": null,
+        "contracts": [
+          "Test"
+        ]
+      },
+      {
+        "name": "OpenZeppelin@@openzeppelin-contracts",
+        "type": "gitsubmod",
+        "version": null,
+        "contracts": [
+          "Strings",
+          "Clones",
+          "IERC20Metadata"
+        ]
+      },
+      {
+        "name": "uniswap@@v2-core",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "Math"
+        ]
+      },
+      {
+        "name": "OpenZeppelin@@openzeppelin-contracts",
+        "type": "clone",
+        "version": "v4.8.0",
+        "contracts": [
+          "Address"
+        ]
+      }
+    ],
+    "tpls_lens": 4,
+    "contracts_lens": 6
+  },
+  "aave@@gho-core": {
+    "name": "aave@@gho-core",
+    "type": "foundry,hardhat",
+    "tpls": [
+      {
+        "name": "foundry-rs@@forge-std",
+        "type": "gitsubmod",
+        "version": null,
+        "contracts": [
+          "Test",
+          "console2",
+          "Script"
+        ]
+      },
+      {
+        "name": "bgd-labs@@aave-stk-v1-5",
+        "type": "gitsubmod",
+        "version": null,
+        "contracts": [
+          "IGhoVariableDebtTokenTransferHook",
+          "IStakedAaveV3",
+          "IERC20",
+          "StakedAaveV3"
+        ]
+      },
+      {
+        "name": "bgd-labs@@aave-address-book",
+        "type": "gitsubmod",
+        "version": null,
+        "contracts": [
+          "AaveV3Ethereum",
+          "AaveV3EthereumAssets",
+          "MiscEthereum",
+          "GovernanceV3Ethereum"
+        ]
+      },
+      {
+        "name": "bgd-labs@@solidity-utils",
+        "type": null,
+        "version": null,
+        "contracts": [
+          "TransparentUpgradeableProxy",
+          "Initializable"
+        ]
+      },
+      {
+        "name": "aave@@aave-v3-core",
+        "type": "gitsubmod",
+        "version": null,
+        "contracts": [
+          "EIP712Base",
+          "ReserveLogic",
+          "MathUtils",
+          "IAToken",
+          "IStableDebtToken",
+          "PercentageMath",
+          "Pool",
+          "UserConfiguration",
+          "Errors",
+          "IReserveInterestRateStrategy",
+          "AdminUpgradeabilityProxy",
+          "ERC20",
+          "StableDebtToken",
+          "IERC20",
+          "VersionedInitializable",
+          "DataTypes",
+          "IPool",
+          "GPv2SafeERC20",
+          "IScaledBalanceToken",
+          "IncentivizedERC20",
+          "PriceOracle",
+          "IAaveIncentivesController",
+          "DebtTokenBase",
+          "IInitializableAToken",
+          "IDefaultInterestRateStrategy",
+          "IACLManager",
+          "InitializableImmutableAdminUpgradeabilityProxy",
+          "ScaledBalanceTokenBase",
+          "SafeCast",
+          "IInitializableDebtToken",
+          "IVariableDebtToken",
+          "IPriceOracle",
+          "Helpers",
+          "WadRayMath",
+          "IPoolAddressesProvider",
+          "MintableIncentivizedERC20",
+          "IPoolConfigurator",
+          "ReserveConfiguration"
+        ]
+      },
+      {
+        "name": "aave@@aave-token",
+        "type": "gitsubmod",
+        "version": null,
+        "contracts": [
+          "WETH9Mock",
+          "TestnetERC20"
+        ]
+      },
+      {
+        "name": "aave@@aave-v3-periphery",
+        "type": "gitsubmod",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "OpenZeppelin@@openzeppelin-contracts",
+        "type": "gitsubmod",
+        "version": null,
+        "contracts": [
+          "EIP712",
+          "Ownable",
+          "IERC3156FlashBorrower",
+          "IERC4626",
+          "ERC4626",
+          "SignatureChecker",
+          "ERC20",
+          "IERC20",
+          "IAccessControl",
+          "AccessControl",
+          "EnumerableSet",
+          "SafeCast",
+          "Math",
+          "IERC3156FlashLender",
+          "Strings"
+        ]
+      },
+      {
+        "name": "hardhat",
+        "type": "^2.20.1",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "hardhat-deploy",
+        "type": "^0.11.22",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "aave@@aave-v3-core",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "AToken",
+          "VariableDebtTokenHarness",
+          "VariableDebtToken",
+          "StableDebtToken",
+          "ScaledBalanceTokenBase",
+          "DefaultReserveInterestRateStrategy"
+        ]
+      },
+      {
+        "name": "transmissions11@@solmate",
+        "type": "clone",
+        "version": "v6",
+        "contracts": [
+          "ERC20"
+        ]
+      },
+      {
+        "name": "smartcontractkit@@chainlink",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "AutomationCompatibleInterface"
+        ]
+      }
+    ],
+    "tpls_lens": 13,
+    "contracts_lens": 76
+  },
+  "FairCrypto@@XEN-crypto": {
+    "name": "FairCrypto@@XEN-crypto",
+    "type": "['hardhat', 'truffle']",
+    "tpls": [
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "npm",
+        "version": "^4.7.3",
+        "contracts": [
+          "ERC20",
+          "IERC165"
+        ]
+      },
+      {
+        "name": "abdk-libraries-solidity",
+        "type": "^3.0.0",
+        "version": "^3.0.0",
+        "contracts": [
+          "ABDKMath64x64"
+        ]
+      },
+      {
+        "name": "truffle-assertions",
+        "type": "^0.9.2",
+        "version": "^0.9.2",
+        "contracts": []
+      },
+      {
+        "name": "hardhat",
+        "type": "^2.21.0",
+        "version": "^2.21.0",
+        "contracts": []
+      }
+    ],
+    "tpls_lens": 4,
+    "contracts_lens": 3
+  },
+  "CompliFi@@complifi-protocol-v1": {
+    "name": "CompliFi@@complifi-protocol-v1",
+    "type": "\"waffle\",\"truffle\",\"truffle\",\"hardhat\"",
+    "tpls": [
+      {
+        "name": "@chainlink/contracts",
+        "type": "0.1.6",
+        "version": "0.1.6",
+        "contracts": [
+          "AggregatorV3Interface",
+          "AggregatorV2V3Interface",
+          "AggregatorInterface"
+        ]
+      },
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "3.4.1",
+        "version": "3.4.1",
+        "contracts": [
+          "Context",
+          "Ownable",
+          "TransparentUpgradeableProxy",
+          "Pausable",
+          "SafeMath",
+          "ERC20",
+          "ERC20Burnable",
+          "IERC20",
+          "IAccessControl",
+          "AccessControl",
+          "ReentrancyGuard",
+          "SignedSafeMath"
+        ]
+      },
+      {
+        "name": "hardhat",
+        "type": "^2.1.1",
+        "version": "^2.1.1",
+        "contracts": []
+      },
+      {
+        "name": "ethereum-waffle",
+        "type": "^3.3.0",
+        "version": "^3.3.0",
+        "contracts": []
+      },
+      {
+        "name": "truffle",
+        "type": "^5.2.4",
+        "version": "^5.2.4",
+        "contracts": []
+      },
+      {
+        "name": "truffle-assertions",
+        "type": "^0.9.2",
+        "version": "^0.9.2",
+        "contracts": []
+      },
+      {
+        "name": "bokkypoobah@@BokkyPooBahsDateTimeLibrary",
+        "type": "clone",
+        "version": "v1.01",
+        "contracts": [
+          "BokkyPooBahsDateTimeLibrary"
+        ]
+      },
+      {
+        "name": "smartcontractkit@@chainlink",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "Owned",
+          "AggregatorProxy"
+        ]
+      },
+      {
+        "name": "compound-finance@@compound-protocol",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "Comp",
+          "EIP20NonStandardInterface"
+        ]
+      },
+      {
+        "name": "OpenZeppelin@@openzeppelin-contracts-upgradeable",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "Initializable",
+          "ContextUpgradeSafe",
+          "OwnableUpgradeSafe",
+          "ERC20PausableMockUpgradeSafe"
+        ]
+      }
+    ],
+    "tpls_lens": 10,
+    "contracts_lens": 24
+  },
+  "gweidart@@evm-flashswap-arb": {
+    "name": "gweidart@@evm-flashswap-arb",
+    "type": "hardhat",
+    "tpls": [
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "3.4.2",
+        "version": null,
+        "contracts": [
+          "ERC20PresetMinterPauser",
+          "Ownable",
+          "EnumerableSet",
+          "SafeERC20",
+          "IERC20"
+        ]
+      },
+      {
+        "name": "ethereum-waffle",
+        "type": "^3.0.0",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "hardhat",
+        "type": "^2.1.2",
+        "version": null,
+        "contracts": [
+          "console"
+        ]
+      },
+      {
+        "name": "uniswap@@v2-core",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "IUniswapV2Callee",
+          "IUniswapV2Pair",
+          "SafeMath"
+        ]
+      },
+      {
+        "name": "OpenZeppelin@@openzeppelin-contracts",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "SafeMath"
+        ]
+      },
+      {
+        "name": "uniswap@@v2-periphery",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "UniswapV2Library",
+          "IWETH"
+        ]
+      }
+    ],
+    "tpls_lens": 6,
+    "contracts_lens": 12
+  },
+  "ribbon-finance@@rvol": {
+    "name": "ribbon-finance@@rvol",
+    "type": "hardhat",
+    "tpls": [
+      {
+        "name": "@chainlink/contracts",
+        "type": "^0.2.2",
+        "version": null,
+        "contracts": [
+          "AggregatorV3Interface"
+        ]
+      },
+      {
+        "name": "@uniswap/v3-core",
+        "type": null,
+        "version": null,
+        "contracts": [
+          "LowGasSafeMath",
+          "FullMath",
+          "TickMath",
+          "IUniswapV3Pool"
+        ]
+      },
+      {
+        "name": "@uniswap/v3-periphery",
+        "type": "^1.0.1",
+        "version": null,
+        "contracts": [
+          "PoolAddress"
+        ]
+      },
+      {
+        "name": "ethereum-waffle",
+        "type": "^3.0.0",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "hardhat",
+        "type": "^2.3.0",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "UKN:npm",
+        "version": null,
+        "contracts": [
+          "SignedSafeMath",
+          "IAccessControl",
+          "IERC20",
+          "AccessControl",
+          "SafeMath"
+        ]
+      },
+      {
+        "name": "dapphub@@ds-math",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "DSMath"
+        ]
+      },
+      {
+        "name": "PaulRBerg@@prb-math",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "PRBMathSD59x18",
+          "PRBMath"
+        ]
+      },
+      {
+        "name": "RyanHendricks@@Black-Scholes-Solidity",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "BlackScholesEstimate"
+        ]
+      },
+      {
+        "name": "uniswap@@v3-periphery",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "OracleLibrary"
+        ]
+      }
+    ],
+    "tpls_lens": 10,
+    "contracts_lens": 16
+  },
+  "LayerZero-Labs@@omnichain-governance-executor": {
+    "name": "LayerZero-Labs@@omnichain-governance-executor",
+    "type": "hardhat",
+    "tpls": [
+      {
+        "name": "@layerzerolabs/solidity-examples",
+        "type": "npm",
+        "version": "0.0.8",
+        "contracts": [
+          "LZEndpointMock",
+          "ILayerZeroEndpoint",
+          "NonblockingLzApp"
+        ]
+      },
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "npm",
+        "version": null,
+        "contracts": [
+          "Ownable",
+          "ReentrancyGuard"
+        ]
+      },
+      {
+        "name": "hardhat",
+        "type": "^2.12.2",
+        "version": "^2.12.2",
+        "contracts": []
+      },
+      {
+        "name": "hardhat-deploy",
+        "type": "^0.11.25",
+        "version": "^0.11.25",
+        "contracts": []
+      }
+    ],
+    "tpls_lens": 4,
+    "contracts_lens": 5
+  },
+  "AelinXYZ@@aelin": {
+    "name": "AelinXYZ@@aelin",
+    "type": "waffle,foundry,hardhat",
+    "tpls": [
+      {
+        "name": "foundry-rs@@forge-std",
+        "type": "git",
+        "version": null,
+        "contracts": [
+          "Test"
+        ]
+      },
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "^4.5.0",
+        "version": "^4.5.0",
+        "contracts": [
+          "SafeERC20",
+          "IERC20",
+          "ERC1155",
+          "IERC1155",
+          "IERC165",
+          "MerkleProof",
+          "SafeMath",
+          "IERC721",
+          "ERC721",
+          "ERC20"
+        ]
+      },
+      {
+        "name": "@eth-optimism/contracts",
+        "type": "npm",
+        "version": "0.3.4",
+        "contracts": []
+      },
+      {
+        "name": "ethereum-waffle",
+        "type": "3.4.4",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "hardhat",
+        "type": "2.10.0",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "ethereum-optimism@@optimism",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "IMerkleDistributor",
+          "MerkleDistributor"
+        ]
+      },
+      {
+        "name": "synthetix",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "Owned",
+          "Pausable",
+          "minimalproxyfactory"
+        ]
+      },
+      {
+        "name": "openzeppelin-solidity-2.3.0",
+        "type": "npm:openzeppelin-solidity@2.3.0",
+        "version": "npm:openzeppelin-solidity@2.3.0",
+        "contracts": []
+      },
+      {
+        "name": "@synthetixio/optimism-networks",
+        "type": "npm",
+        "version": "2.56.3",
+        "contracts": []
+      },
+      {
+        "name": "@openzeppelin/legacy-contracts",
+        "type": "npm",
+        "version": "npm:@openzeppelin/contracts@3.4.2",
+        "contracts": []
+      }
+    ],
+    "tpls_lens": 10,
+    "contracts_lens": 16
+  },
+  "EquationDAO@@equation-contracts": {
+    "name": "EquationDAO@@equation-contracts",
+    "type": "\u00a0\"foundry\",\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \"hardhat\",",
+    "tpls": [
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "^4.9.3",
+        "version": null,
+        "contracts": [
+          "GovernorVotes",
+          "ERC20Permit",
+          "GovernorTimelockControl",
+          "Multicall",
+          "IERC20",
+          "ERC20Votes",
+          "IGovernor",
+          "SafeMath",
+          "Math",
+          "Governor",
+          "ERC721Metadata",
+          "Ownable",
+          "IAccessControl",
+          "GovernorCountingSimple",
+          "IERC20Permit",
+          "GovernorSettings",
+          "GovernorVotesQuorumFraction",
+          "TimelockController",
+          "Address",
+          "ERC721Holder",
+          "Votes",
+          "ERC721Enumerable",
+          "ERC20Burnable",
+          "Counters",
+          "ERC20Capped",
+          "ECDSA",
+          "AccessControl",
+          "IERC721",
+          "Create2",
+          "ERC721",
+          "ERC20"
+        ]
+      },
+      {
+        "name": "@uniswap/v4-core",
+        "type": "npm",
+        "version": "github:Uniswap/v4-core",
+        "contracts": [
+          "TickMath",
+          "SqrtPriceMath"
+        ]
+      },
+      {
+        "name": "solady",
+        "type": "^0.0.124",
+        "version": null,
+        "contracts": [
+          "LibBit"
+        ]
+      },
+      {
+        "name": "hardhat",
+        "type": "^2.14.0",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "dapphub@@ds-test",
+        "type": "git",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "foundry-rs/forge-std",
+        "type": "download",
+        "version": "1.6.0",
+        "contracts": [
+          "Test"
+        ]
+      },
+      {
+        "name": "dapphub/ds-test",
+        "type": "download",
+        "version": "1.0.0",
+        "contracts": []
+      },
+      {
+        "name": "OpenZeppelin@@openzeppelin-contracts",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "SafeCast",
+          "SafeERC20",
+          "ReentrancyGuard",
+          "Math",
+          "GovernorTimelockControlMock",
+          "MyGovernor",
+          "MyToken"
+        ]
+      },
+      {
+        "name": "ChainLink",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "ChainLinkAggregato"
+        ]
+      }
+    ],
+    "tpls_lens": 9,
+    "contracts_lens": 43
+  },
+  "harvest-finance@@harvest": {
+    "name": "harvest-finance@@harvest",
+    "type": "truffle",
+    "tpls": [
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "npm",
+        "version": "^2.5.0",
+        "contracts": [
+          "Math",
+          "ERC20Mintable",
+          "ReentrancyGuard",
+          "ERC20Capped",
+          "ERC20Detailed",
+          "SafeERC20",
+          "IERC20",
+          "Ownable",
+          "Address",
+          "SafeMath",
+          "ERC20Burnable",
+          "ERC20"
+        ]
+      },
+      {
+        "name": "@studydefi/money-legos",
+        "type": "import",
+        "version": null,
+        "contracts": [
+          "ICEther"
+        ]
+      },
+      {
+        "name": "truffle",
+        "type": "5.1.31",
+        "version": null,
+        "contracts": []
+      },
+      {
+        "name": "@openzeppelin/upgrades",
+        "type": "import",
+        "version": null,
+        "contracts": [
+          "Initializable",
+          "BaseUpgradeabilityProxy"
+        ]
+      },
+      {
+        "name": "OpenZeppelin@@openzeppelin-contracts",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "Math",
+          "ReentrancyGuard",
+          "ERC20Detailed",
+          "Context",
+          "SafeERC20",
+          "Ownable",
+          "Address",
+          "IERC20",
+          "SafeMath",
+          "ERC20"
+        ]
+      },
+      {
+        "name": "Synthetix",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "SynthetixReward",
+          "CurveRewards"
+        ]
+      },
+      {
+        "name": "uniswap@@v2-core",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "IUniswapV2ERC20",
+          "IUniswapV2Factory",
+          "IUniswapV2Pair"
+        ]
+      },
+      {
+        "name": "uniswap@@v2-periphery",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "IUniswapV1Factory",
+          "IUniswapV2Migrator",
+          "IWETH",
+          "IUniswapV1Exchange",
+          "IUniswapV2Router01"
+        ]
+      },
+      {
+        "name": "makerdao@@dss",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "LibNote",
+          "Dai"
+        ]
+      },
+      {
+        "name": "compound-finance@@compound-protocol",
+        "type": "clone",
+        "version": null,
+        "contracts": [
+          "CErc20Interface",
+          "CDelegatorInterface",
+          "CDelegationStorage",
+          "CDelegateInterface",
+          "CErc20Storage",
+          "CTokenStorage",
+          "CTokenInterface",
+          "InterestRateModel"
+        ]
+      }
+    ],
+    "tpls_lens": 10,
+    "contracts_lens": 45
+  },
+  "FractonProtocol@@FractonV1": {
+    "name": "FractonProtocol@@FractonV1",
+    "type": null,
+    "tpls": [
+      {
+        "name": "@openzeppelin/contracts",
+        "type": "import",
+        "version": null,
+        "contracts": [
+          "Counters",
+          "ERC1155URIStorage",
+          "ERC721Metadata",
+          "IERC20",
+          "Ownable",
+          "ERC1155",
+          "IERC1155",
+          "ERC721Holder",
+          "ERC20Burnable",
+          "ERC1155Holder",
+          "SafeMath",
+          "IERC721",
+          "Create2",
+          "ERC721Enumerable",
+          "ERC721",
+          "ERC20"
+        ]
+      },
+      {
+        "name": "@chainlink/contracts",
+        "type": "import",
+        "version": null,
+        "contracts": [
+          "VRFCoordinatorV2Interface",
+          "VRFConsumerBaseV2"
+        ]
+      }
+    ],
+    "tpls_lens": 2,
+    "contracts_lens": 18
+  },
+  "z0r0z@@MultiVault": {
+    "name": "z0r0z@@MultiVault",
+    "type": null,
+    "tpls": [
+      {
+        "name": "Rari-Capital@@solmate",
+        "type": "https://github.com/Rari-Capital/solmate",
+        "version": null,
+        "contracts": [
+          "SafeTransferLib",
+          "ERC20",
+          "ERC1155",
+          "FixedPointMathLib"
+        ]
+      }
+    ],
+    "tpls_lens": 1,
+    "contracts_lens": 4
+  }
+}

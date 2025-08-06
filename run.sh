@@ -1,0 +1,1 @@
+nohup python main.py > running_{date}.log 2>&1 &

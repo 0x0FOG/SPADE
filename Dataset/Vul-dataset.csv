@@ -1,0 +1,341 @@
+ghsa_id,cve_id,summary,description,severity,published_at,updated_at,vulnerabilities,patch_commit_hash,last_changed,version_range,patched_version,contract,functions
+GHSA-9vx6-7xxf-x967,CVE-2024-27094,Base64 encoding may read from potentially dirty memory,"### Impact
+
+The `Base64.encode` function encodes a `bytes` input by iterating over it in chunks of 3 bytes. When this input is not a multiple of 3, the last iteration may read parts of the memory that are beyond the input buffer.
+
+Although the `encode` function pads the output for these cases, up to 4 bits of data are kept between the encoding and padding, corrupting the output if these bits were dirty (i.e. memory after the input is not 0). These conditions are more frequent in the following scenarios:
+
+- A `bytes memory` struct is allocated just after the input and the first bytes of it are non-zero.
+- The memory pointer is set to a non-empty memory location before allocating the input.
+
+Developers should evaluate whether the extra bits can be maliciously manipulated by an attacker.
+
+### Patches
+
+Upgrade to 5.0.2 or 4.9.6.
+
+### References
+
+This issue was reported by the Independent Security Researcher Riley Holterhus through Immunefi (@rileyholterhus on X)",low,2024-02-29T17:38:34Z,2024-02-29T17:38:35Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=4.5.0 <5.0.2', 'patched_versions': '5.0.2,4.9.6', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=4.5.0 <5.0.2', 'patched_versions': '5.0.2,4.9.6', 'vulnerable_functions': []}]","92224533b1263772b0774eec3134e132a3d7b2a6,a6286d0fded8771b3a645e5813e51993c490399c",,>=4.5.0 <5.0.2,"5.0.2,4.9.6",Base64,encode
+GHSA-699g-q6qh-q4v8,CVE-2023-49798,Duplicated execution of subcalls in v4.9.4,"
+### Context
+Merge conflict resolution issue when porting the v5.0.1 `Multicall` update to the v4.9 branch caused a duplicated line.
+
+### Impact
+Versions using `Multicall` from `@openzeppelin/contracts@4.9.4` and `@openzeppelin/contracts-upgradeable@4.9.4` will execute each subcall twice. Concretely, this exposes a user to unintentionally duplicate operations like asset transfers.
+
+### Patches
+The duplicated `delegatecall` was removed in 4.9.5. The 4.9.4 version is marked as deprecated.",medium,2023-12-08T21:34:12Z,2023-12-08T23:25:13Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '4.9.4', 'patched_versions': '4.9.5', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '4.9.4', 'patched_versions': '4.9.5', 'vulnerable_functions': []}]",88ac712e06832bce73b41e8166cded2729e25205,,4.9.4,4.9.5,Multicall,
+GHSA-g4vp-m682-qqmp,CVE-2023-40014,ERC2771Context with custom forwarder may lead to zero-valued _msgSender,"### Impact
+
+Contracts using `ERC2771Context` along with a custom trusted forwarder may see `_msgSender` return `address(0)` in calls that originate from the forwarder with calldata shorter than 20 bytes. This combination of circumstances does not appear to be common, in particular it is not the case for `MinimalForwarder` from OpenZeppelin Contracts, or any deployed forwarder the team is aware of, given that the signer address is appended to all calls that originate from these forwarders.
+
+### Patches
+
+The problem has been patched in v4.9.3.
+",low,2023-08-10T18:15:42Z,2023-08-10T18:51:38Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=4.0.0 <4.9.3', 'patched_versions': '4.9.3', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=4.0.0 <4.9.3', 'patched_versions': '4.9.3', 'vulnerable_functions': []}]","9445f96223041abf2bf08daa56f8da50b674cbcd,e4435eed757d4309436b1e06608e97b6d6e2fdb5",,>=4.0.0 <4.9.3,4.9.3,ERC2771Context,_msgData
+GHSA-wprv-93r4-jj2p,CVE-2023-34459,MerkleProof multiproofs may allow proving arbitrary leaves for specific trees,"### Impact
+
+When the `verifyMultiProof`, `verifyMultiProofCalldata`, `processMultiProof`, or `processMultiProofCalldata` functions are in use, it is possible to construct merkle trees that allow forging a valid multiproof for an arbitrary set of leaves.
+
+A contract may be vulnerable if it uses multiproofs for verification and the merkle tree that is processed includes a node with value 0 at depth 1 (just under the root). This could happen inadvertently for balanced trees with 3 leaves or less, if the leaves are not hashed. This could happen deliberately if a malicious tree builder includes such a node in the tree.
+
+A contract is not vulnerable if it uses single-leaf proving (`verify`, `verifyCalldata`, `processProof`, or `processProofCalldata`), or if it uses multiproofs with a known tree that has hashed leaves. Standard merkle trees produced or validated with the [@openzeppelin/merkle-tree](https://github.com/OpenZeppelin/merkle-tree) library are safe.
+
+### Patches
+
+The problem has been patched in 4.9.2
+
+### Workarounds
+
+If you are using multiproofs: When constructing merkle trees hash the leaves and do not insert empty nodes in your trees. Using the [@openzeppelin/merkle-tree](https://www.npmjs.com/package/@openzeppelin/merkle-tree) package eliminates this issue. Do not accept user-provided merkle roots without reconstructing at least the first level of the tree. Verify the merkle tree structure by reconstructing it from the leaves.
+
+### Credit
+
+0xDACA",medium,2023-06-16T21:04:17Z,2023-06-16T22:07:14Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=4.7.0 <4.9.2', 'patched_versions': '4.9.2', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=4.7.0 <4.9.2', 'patched_versions': '4.9.2', 'vulnerable_functions': []}]",4d2383e17186be3e8ccf5a442e9686ecc7de1c55,,>=4.7.0 <4.9.2,4.9.2,MerkleProof,"processMultiProofCalldata,processMultiProof"
+GHSA-5h3x-9wvq-w4m2,CVE-2023-34234,Governor proposal creation may be blocked by frontrunning,"### Impact
+
+By frontrunning the creation of a proposal, an attacker can become the proposer and gain the ability to cancel it. The attacker can do this repeatedly to try to prevent a proposal from being proposed at all.
+
+This impacts the `Governor` contract in v4.9.0 only, and the `GovernorCompatibilityBravo` contract since v4.3.0.
+
+### Patches
+
+The problem has been patched in 4.9.1 by introducing opt-in frontrunning protection.
+
+### Workarounds
+
+Submit the proposal creation transaction to an endpoint with frontrunning protection.
+
+### Credit
+
+Reported by Lior Abadi and Joaquin Pereyra from Coinspect.
+
+### References
+
+https://www.coinspect.com/openzeppelin-governor-dos/",medium,2023-06-07T01:47:52Z,2023-06-07T20:24:34Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=4.3.0 <4.9.1', 'patched_versions': '4.9.1', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=4.3.0 <4.9.1', 'patched_versions': '4.9.1', 'vulnerable_functions': []}]",d9474327a492f9f310f31bc53f38dbea56ed9a57,,>=4.3.0 <4.9.1,4.9.1,GovernorCompatibilityBravo,all
+GHSA-mx2q-35m2-x2rh,CVE-2023-30541,TransparentUpgradeableProxy clashing selector calls may not be delegated,"### Impact
+
+A function in the implementation contract may be inaccessible if its selector clashes with one of the proxy's own selectors. Specifically, if the clashing function has a different signature with incompatible ABI encoding, the proxy could revert while attempting to decode the arguments from calldata.
+
+The probability of an accidental clash is negligible, but one could be caused deliberately.
+
+### Patches
+
+The issue has been fixed in v4.8.3.
+
+### Workarounds
+
+If a function appears to be inaccessible for this reason, it may be possible to craft the calldata such that ABI decoding does not fail at the proxy and the function is properly proxied through.
+
+### References
+
+https://github.com/OpenZeppelin/openzeppelin-contracts/pull/4154
+",low,2023-04-13T20:44:02Z,2023-04-14T14:18:52Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=3.2.0 <4.8.3', 'patched_versions': '4.8.3', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=3.2.0 <4.8.3', 'patched_versions': '4.8.3', 'vulnerable_functions': []}]",5523c1482bd0a503e4c4dfe821bd2f6b523f3c86,pull/4154,>=3.2.0 <4.8.3,4.8.3,TransparentUpgradeableProxy,_beforeFallback
+GHSA-93hq-5wgc-jc82,CVE-2023-30542,GovernorCompatibilityBravo may trim proposal calldata,"### Impact
+
+The proposal creation entrypoint (`propose`) in `GovernorCompatibilityBravo` allows the creation of proposals with a `signatures` array shorter than the `calldatas` array. This causes the additional elements of the latter to be ignored, and if the proposal succeeds the corresponding actions would eventually execute without any calldata. The `ProposalCreated` event correctly represents what will eventually execute, but the proposal parameters as queried through `getActions` appear to respect the original intended calldata.
+
+### Patches
+
+This issue has been patched in v4.8.3.
+
+### Workarounds
+
+Ensure that all proposals that pass through governance have equal length `signatures` and `calldatas` parameters.
+",medium,2023-04-13T20:43:58Z,2023-04-14T14:19:13Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=4.3.0 <4.8.3', 'patched_versions': '4.8.3', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=4.3.0 <4.8.3', 'patched_versions': '4.8.3', 'vulnerable_functions': []}]",c366de3626f68b17a1636693c5d01e3f9d0535ec,"pull/3100, no",>=4.3.0 <4.8.3,4.8.3,GovernorCompatibilityBravo,_encodeCalldata
+GHSA-878m-3g6q-594q,CVE-2023-26488,ERC721Consecutive incorrect balance update with batch of 1,"### Impact
+
+The ERC721Consecutive contract designed for minting NFTs in batches does not update balances when a batch has size 1 and consists of a single token. Subsequent transfers from the receiver of that token may overflow the balance as reported by `balanceOf`.
+
+The issue exclusively presents with batches of size 1.
+
+### Patches
+
+The issue has been patched in 4.8.2.
+
+<!-- ### References -->
+
+",medium,2023-03-02T23:24:58Z,2023-03-02T23:37:18Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=4.8.0 <4.8.2', 'patched_versions': '4.8.2', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=4.8.0 <4.8.2', 'patched_versions': '4.8.2', 'vulnerable_functions': []}]",167bf67ed3907f4a674043496019fa346cee7705,,>=4.8.0 <4.8.2,4.8.2,ERC721Consecutive,_mintConsecutive
+GHSA-4h98-2769-gh6h,CVE-2022-35961,ECDSA signature malleability,"### Impact
+
+The functions `ECDSA.recover` and `ECDSA.tryRecover` are vulnerable to a kind of signature malleability due to accepting EIP-2098 compact signatures in addition to the traditional 65 byte signature format. This is only an issue for the functions that take a single `bytes` argument, and not the functions that take `r, v, s` or `r, vs` as separate arguments.
+
+The potentially affected contracts are those that implement signature reuse or replay protection by marking the signature itself as used rather than the signed message or a nonce included in it. A user may take a signature that has already been submitted, submit it again in a different form, and bypass this protection.
+
+### Patches
+
+The issue has been patched in 4.7.3.
+
+
+### For more information
+
+If you have any questions or comments about this advisory, or need assistance deploying a fix, email us at [security@openzeppelin.com](mailto:security@openzeppelin.com).
+",high,2022-08-10T19:12:47Z,2022-08-10T21:06:57Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>= 4.1.0 < 4.7.3', 'patched_versions': '4.7.3', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>= 4.1.0 < 4.7.3', 'patched_versions': '4.7.3', 'vulnerable_functions': []}]",d693d89d99325f395182e4f547dbf5ff8e5c3c87,pull/3610,>= 4.1.0 < 4.7.3,4.7.3,ECDSA,tryRecover
+GHSA-9j3m-g383-29qr,CVE-2022-35916,Cross chain utilities for Arbitrum L2 see EOA calls as cross chain calls,"### Impact
+
+Contracts using the cross chain utilies for Arbitrum L2, `CrossChainEnabledArbitrumL2` or `LibArbitrumL2`, will classify direct interactions of externally owned accounts (EOAs) as cross chain calls, even though they are not started on L1. This is assessed as low severity because any action taken by an EOA on the contract could also be taken by the EOA through the bridge if the issue was not present.
+
+### Patches
+
+This issue has been patched in v4.7.2.
+
+### References
+
+https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3578
+
+### For more information
+
+If you have any questions or comments about this advisory, or need assistance deploying a fix, email us at [security@openzeppelin.com](mailto:security@openzeppelin.com).",low,2022-07-28T16:00:58Z,2022-07-28T21:12:11Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>= 4.6.0 < 4.7.2', 'patched_versions': '4.7.2', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>= 4.6.0 < 4.7.2', 'patched_versions': '4.7.2', 'vulnerable_functions': []}]",81336aefb52d5777cd140cf2eac31fdf65d9bc95,pull/3578,>= 4.6.0 < 4.7.2,4.7.2,"CrossChainEnabledArbitrumL2, LibArbitrumL2","isCrossChain,crossChainSender"
+GHSA-xrc4-737v-9q75,CVE-2022-31198,GovernorVotesQuorumFraction updates to quorum may affect past defeated proposals,"### Impact
+
+This issue concerns instances of Governor that use the module `GovernorVotesQuorumFraction`, a mechanism that determines quorum requirements as a percentage of the voting token's total supply. In affected instances, when a proposal is passed to lower the quorum requirement, past proposals may become executable if they had been defeated only due to lack of quorum, and the number of votes it received meets the new quorum requirement.
+
+Analysis of instances on chain found only one proposal that met this condition, and we are actively monitoring for new occurrences of this particular issue.
+
+### Patches
+
+This issue has been patched in v4.7.2.
+
+### Workarounds
+
+Avoid lowering quorum requirements if a past proposal was defeated for lack of quorum.
+
+### References
+
+https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3561
+
+### For more information
+
+If you have any questions or comments about this advisory, or need assistance deploying the fix, email us at [security@openzeppelin.com](mailto:security@openzeppelin.com).",high,2022-07-28T16:00:52Z,2022-07-28T21:09:18Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>= 4.3.0 < 4.7.2', 'patched_versions': '4.7.2', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>= 4.3.0 < 4.7.2', 'patched_versions': '4.7.2', 'vulnerable_functions': []}]",8ea1fc87c9686ce203a2fa38f7b789246e4e16f7,pull/3561,>= 4.3.0 < 4.7.2,4.7.2,GovernorVotesQuorumFraction,"quorumNumerator,quorum"
+GHSA-7grf-83vw-6f5x,CVE-2022-35915,ERC165Checker unbounded gas consumption,"### Impact
+
+The target contract of an EIP-165 `supportsInterface` query can cause unbounded gas consumption by returning a lot of data, while it is generally assumed that this operation has a bounded cost.
+
+### Patches
+
+The issue has been fixed in v4.7.2.
+
+### References
+
+https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3587
+
+### For more information
+
+If you have any questions or comments about this advisory, or need assistance deploying a fix, email us at [security@openzeppelin.com](mailto:security@openzeppelin.com).",medium,2022-07-28T16:00:55Z,2022-07-28T21:10:51Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=2.0.0 < 4.7.2', 'patched_versions': '4.7.2', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': 'openzeppelin-solidity'}, 'vulnerable_version_range': '>=2.0.0', 'patched_versions': '', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=3.2.0 < 4.7.2', 'patched_versions': '4.7.2', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': 'openzeppelin-eth'}, 'vulnerable_version_range': '>=2.0.0', 'patched_versions': '', 'vulnerable_functions': []}]",dc4869eb233e2f1b1f9ee96f4a406efa449e9753,pull/3587,>=2.0.0 < 4.7.2,4.7.2,ERC165Checker,supportsInterface
+GHSA-4g63-c64m-25w9,CVE-2022-31172,SignatureChecker may revert on invalid EIP-1271 signers,"### Impact
+
+`SignatureChecker.isValidSignatureNow` is not expected to revert. However, an incorrect assumption about Solidity 0.8's `abi.decode` allows some cases to revert, given a target contract that doesn't implement EIP-1271 as expected.
+
+The contracts that may be affected are those that use `SignatureChecker` to check the validity of a signature and handle invalid signatures in a way other than reverting. We believe this to be unlikely.
+
+### Patches
+
+The issue was patched in 4.7.1.
+
+### References
+
+https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3552
+
+### For more information
+
+If you have any questions or comments about this advisory, or need assistance deploying the fix, email us at [security@openzeppelin.com](mailto:security@openzeppelin.com).",medium,2022-07-20T14:29:46Z,2022-07-20T17:27:46Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>= 4.1.0 <4.7.1', 'patched_versions': '4.7.1', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>= 4.1.0 <4.7.1', 'patched_versions': '4.7.1', 'vulnerable_functions': []}]",628a6e2866620fe638fc3dd77419b5572d3b87d7,pull/3552,>= 4.1.0 <4.7.1,4.7.1,SignatureChecker,isValidSignatureNow
+GHSA-qh9x-gcfh-pcrw,CVE-2022-31170,ERC165Checker may revert instead of returning false,"### Impact
+
+`ERC165Checker.supportsInterface` is designed to always successfully return a boolean, and under no circumstance revert. However, an incorrect assumption about Solidity 0.8's `abi.decode` allows some cases to revert, given a target contract that doesn't implement EIP-165 as expected, specifically if it returns a value other than 0 or 1.
+
+The contracts that may be affected are those that use `ERC165Checker` to check for support for an interface and then handle the lack of support in a way other than reverting.
+
+### Patches
+
+The issue was patched in 4.7.1.
+
+### References
+
+https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3552
+
+### For more information
+
+If you have any questions or comments about this advisory, or need assistance deploying the fix, email us at [security@openzeppelin.com](mailto:security@openzeppelin.com).
+",high,2022-07-20T14:29:50Z,2022-07-20T15:28:26Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=4.0.0 <4.7.1', 'patched_versions': '4.7.1', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=4.0.0 <4.7.1', 'patched_versions': '4.7.1', 'vulnerable_functions': []}]",,,>=4.0.0 <4.7.1,4.7.1,ERC165Checker,supportsInterface
+GHSA-m6w8-fq7v-ph4m,,GovernorCompatibilityBravo incorrect ABI encoding may lead to unexpected behavior,"### Impact
+
+The `GovernorCompatibilityBravo` module may lead to the creation of governance proposals that execute function calls with incorrect arguments due to bad ABI encoding. This happens if the proposal is created using explicit function signatures, e.g. a proposal to invoke the function `foo(uint256)` is created as `propose([target], [0], [""foo(uint256)""], [""0x00..01""])`. If the function selector is provided as part of the encoded proposal data the issue is not present, e.g. the same proposal is created as `propose([target], [0], [""0x2fbebd3800..01""])`, where `2fbebd38` is the function selector.
+
+We've assessed the instances of this contract found on chain, and did not find any occurrence of this bug in the past. Proposal creation through Tally or OpenZeppelin Defender is not affected. The core `Governor` contract on its own is not affected.
+
+### Patches
+
+A fix is included in version v4.4.2 of `@openzeppelin/contracts` and `@openzeppelin/contracts-upgradeable`.
+
+### Workarounds
+
+Do not create proposals using explicit function signatures. Instead, use the `propose` function without the `signatures` argument, and create the proposal using the fully ABI-encoded function call including the function selector in the `calldatas` argument as explained above.
+
+### References
+
+https://github.com/OpenZeppelin/openzeppelin-contracts/issues/3099
+
+### Credits
+
+This issue was identified and reported by @GeraldHost.
+
+### For more information
+
+If you have any questions, comments, or need assistance regarding this advisory, email us at security@openzeppelin.com.
+
+To submit security reports please use [our bug bounty on Immunefi](https://immunefi.com/bounty/openzeppelin/).",medium,2022-01-11T23:15:41Z,2022-01-12T21:09:06Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=4.3.0 <4.4.2', 'patched_versions': '4.4.2', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=4.3.0 <4.4.2', 'patched_versions': '4.4.2', 'vulnerable_functions': []}]",c366de3626f68b17a1636693c5d01e3f9d0535ec,pull/3100,>=4.3.0 <4.4.2,4.4.2,GovernorCompatibilityBravo,_encodeCalldata
+GHSA-9c22-pwxw-p6hx,CVE-2021-46320,Initializer reentrancy may lead to double initialization,"### Impact
+
+Initializer functions that are invoked separate from contract creation (the most prominent example being minimal proxies) may be reentered if they make an untrusted non-view external call.
+
+Once an initializer has finished running it can never be re-executed. However, an exception put in place to support multiple inheritance made reentrancy possible in the scenario described above, breaking the expectation that there is a single execution.
+
+Note that upgradeable proxies are commonly initialized together with contract creation, where reentrancy is not feasible, so the impact of this issue is believed to be minor.
+
+### Patches
+
+A fix is included in the version v4.4.1 of `@openzeppelin/contracts` and `@openzeppelin/contracts-upgradeable`.
+
+### Workarounds
+
+Avoid untrusted external calls during initialization.
+
+### References
+https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3006
+
+### Credits
+
+This issue was identified and reported by @chaitinblockchain through [our bug bounty on Immunefi](https://immunefi.com/bounty/openzeppelin/).
+
+### For more information
+
+If you have any questions or comments about this advisory, or need assistance executing the mitigation, email us at security@openzeppelin.com.
+
+<!-- { ""contracts"": [""Initializable""] } -->",low,2021-12-14T19:07:16Z,2023-03-11T04:29:03Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=3.2.0 <4.4.1', 'patched_versions': '4.4.1', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=3.2.0 <4.4.1', 'patched_versions': '4.4.1', 'vulnerable_functions': []}]",08840b9f8c21b235466b6d0c5a00a4d3a2de2682,pull/3006,>=3.2.0 <4.4.1,4.4.1, Initializable,Initializer
+GHSA-wmpv-c2jp-j2xg,,ERC1155Supply vulnerability in OpenZeppelin Contracts,"When ERC1155 tokens are minted, a callback is invoked on the receiver of those tokens, as required by the spec. When including the `ERC1155Supply` extension, total supply is not updated until after the callback, thus during the callback the reported total supply is lower than the real number of tokens in circulation.
+
+### Impact
+If a system relies on accurately reported supply, an attacker may be able to mint tokens and invoke that system after receiving the token balance but before the supply is updated.
+
+### Patches
+A fix is included in version 4.3.3 of `@openzeppelin/contracts` and `@openzeppelin/contracts-upgradeable`.
+
+### Workarounds
+If accurate supply is relevant, do not mint tokens to untrusted receivers.
+
+### Credits
+The issue was identified and reported by @ChainSecurityAudits.
+
+### For more information
+Read [TotalSupply Inconsistency in ERC1155 NFT Tokens](https://medium.com/chainsecurity/totalsupply-inconsistency-in-erc1155-nft-tokens-8f8e3b29f5aa) by @ChainSecurityAudits for a more detailed breakdown.
+
+If you have any questions or comments about this advisory, email us at security@openzeppelin.com.",low,2021-11-15T15:00:53Z,2021-11-15T15:00:53Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>= 4.2.0 < 4.3.3', 'patched_versions': '4.3.3', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>= 4.2.0 < 4.3.3', 'patched_versions': '4.3.3', 'vulnerable_functions': []}]",,,>= 4.2.0 < 4.3.3,4.3.3,ERC1155Supply,
+GHSA-5vp3-v4hc-gx76,CVE-2021-41264,UUPSUpgradeable vulnerability in OpenZeppelin Contracts,"### Impact
+
+Upgradeable contracts using `UUPSUpgradeable` may be vulnerable to an attack affecting uninitialized implementation contracts. We will update this advisory with more information soon.
+
+### Patches
+
+A fix is included in version 4.3.2 of `@openzeppelin/contracts` and `@openzeppelin/contracts-upgradeable`.
+
+### Workarounds
+
+Initialize implementation contracts using `UUPSUpgradeable` by invoking the initializer function (usually called `initialize`). An example is provided [in the forum](https://forum.openzeppelin.com/t/security-advisory-initialize-uups-implementation-contracts/15301).
+
+### References
+
+[Post-mortem](https://forum.openzeppelin.com/t/uupsupgradeable-vulnerability-post-mortem/15680).
+
+### For more information
+
+If you have any questions or comments about this advisory, or need assistance executing the mitigation, email us at security@openzeppelin.com.",critical,2021-09-14T21:17:11Z,2021-11-16T21:19:14Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>= 4.1.0 < 4.3.2', 'patched_versions': '4.3.2', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>= 4.1.0 < 4.3.2', 'patched_versions': '4.3.2', 'vulnerable_functions': []}]",024cc50df478d2e8f78539819749e94d6df60592,,>= 4.1.0 < 4.3.2,4.3.2,UUPSUpgradeable,"upgradeTo,upgradeToAndCall"
+GHSA-fg47-3c2x-m2wr,CVE-2021-39167,TimelockController vulnerability in OpenZeppelin Contracts,"### Impact
+
+A vulnerability in `TimelockController` allowed an actor with the executor role to take immediate control of the timelock, by resetting the delay to 0 and escalating privileges, thus gaining unrestricted access to assets held in the contract. Instances with the executor role set to ""open"" allow anyone to use the executor role, thus leaving the timelock at risk of being taken over by an attacker.
+
+### Patches
+
+A fix is included in the following releases of `@openzeppelin/contracts` and `@openzeppelin/contracts-upgradeable`:
+- 4.3.1
+- 3.4.2
+- 3.4.2-solc-0.7
+
+Deployed instances of `TimelockController` should be replaced with a fixed version by migrating all assets, ownership, and roles.
+
+### Workarounds
+
+Revoke the executor role from accounts not strictly under the team's control. We recommend revoking all executors that are not also proposers. When applying this mitigation, ensure there is at least one proposer and executor remaining.
+
+### References
+
+[Post-mortem](https://forum.openzeppelin.com/t/timelockcontroller-vulnerability-postmortem/14958).
+
+### Credits
+
+The issue was identified by an anonymous white hat hacker through [Immunefi](https://immunefi.com/).
+
+### For more information
+
+If you have any questions or comments about this advisory, or need assistance executing the mitigation, email us at security@openzeppelin.com.
+",critical,2021-08-26T21:04:49Z,2021-09-13T20:24:28Z,"[{'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts'}, 'vulnerable_version_range': '>=4.0.0 <=4.3.0, >=3.3.0 <=3.4.1, 3.3.0-solc-0.7, 3.4.0-solc-0.7, 3.4.1-solc-0.7-2', 'patched_versions': '4.3.1, 3.4.2, 3.4.2-solc-0.7', 'vulnerable_functions': []}, {'package': {'ecosystem': 'npm', 'name': '@openzeppelin/contracts-upgradeable'}, 'vulnerable_version_range': '>=4.0.0 <=4.3.0, >=3.3.0 <=3.4.1, 3.3.0-solc-0.7, 3.4.0-solc-0.7, 3.4.1-solc-0.7-2', 'patched_versions': '4.3.1, 3.4.2, 3.4.2-solc-0.7', 'vulnerable_functions': []}]",cec4f2ef57495d8b1742d62846da212515d99dd5,,">=4.0.0 <=4.3.0, >=3.3.0 <=3.4.1, 3.3.0-solc-0.7, 3.4.0-solc-0.7, 3.4.1-solc-0.7-2","4.3.1, 3.4.2, 3.4.2-solc-0.7",TimelockController,"execute,executeBatch,_beforeCall"
