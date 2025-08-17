@@ -1,8 +1,4 @@
 # data folders
-/Others/
-/repo_data
-downstream_analyzer/
-data/**
 **.bak
 
 # Byte-compiled / optimized / DLL files
