@@ -1,5 +1,6 @@
 # data folders
 **.bak
+.skip
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

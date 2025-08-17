@@ -16,7 +16,6 @@ charset-normalizer==3.3.2
 click==8.1.7
 comm @ file:///croot/comm_1709322850197/work
 contourpy @ file:///croot/contourpy_1700583582875/work
-cryptography==42.0.5
 cycler @ file:///tmp/build/80754af9/cycler_1637851556182/work
 cytoolz==0.12.3
 dataclassy==0.11.1
@@ -159,7 +158,6 @@ userpath==1.9.2
 vvm==0.1.0
 vyper==0.3.10
 wcwidth==0.2.13
-web3==6.15.1
 websockets==12.0
 wrapt==1.16.0
 yarl==1.9.4
